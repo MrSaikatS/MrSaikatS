@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="726" height="242" viewBox="0 0 726 242" role="img" aria-labelledby="title">
+<title id="title">AI workflow: research agents, a lead agent that plans, build agents, then review, browser and behavior checks before I ship</title>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif}
+.n{font-size:12px;font-weight:600;fill:#f0f6fc}
+.m{font-size:11px;fill:#9198a1}
+.fo{opacity:0}
+.fi{animation:fi .15s ease-out both}
+.fo{animation:fo .15s ease-in both}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .35s cubic-bezier(.3,1.5,.6,1) both}
+.spin{transform-box:fill-box;transform-origin:center;animation:spin 0.8s linear}
+@keyframes fi{from{opacity:0}}
+@keyframes fo{from{opacity:1}to{opacity:0}}
+@keyframes pop{from{opacity:0;transform:scale(.4)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.fi,.fo,.pop,.spin{animation:none}}
+</style>
+<clipPath id="panel"><rect x=".5" y=".5" width="725" height="241" rx="6"/></clipPath>
+<g clip-path="url(#panel)"><rect width="726" height="242" fill="#0d1117"/><rect y="40" width="726" height="202" fill="#010409"/></g>
+<path d="M0 40.5H726" stroke="#3d444d"/>
+<rect x=".5" y=".5" width="725" height="241" rx="6" fill="none" stroke="#3d444d"/>
+<text x="16" y="25"><tspan class="n">ai-workflow.yml</tspan><tspan class="m" dx="8">on: every change</tspan></text>
+<g class="fo" style="animation-delay:3.20s"><circle class="spin" style="animation-iteration-count:5" cx="700" cy="20" r="6" fill="none" stroke="#d29922" stroke-width="2" stroke-dasharray="26 12" stroke-linecap="round"/><text x="686" y="24.5" text-anchor="end" class="n">In progress</text></g>
+<g class="fi" style="animation-delay:3.20s"><circle cx="700" cy="20" r="7" fill="#3fb950"/><path d="M696.8 20.1l2.1 2.1 4.3-4.3" fill="none" stroke="#0d1117" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><text x="686" y="24.5" text-anchor="end" class="n">Success</text></g>
+<path d="M128 141C145 141 145 141 162 141" fill="none" stroke="#656c76" stroke-width="1.5"/>
+<path d="M274 141C290.5 141 290.5 141 307 141" fill="none" stroke="#656c76" stroke-width="1.5"/>
+<path d="M419 141C436 141 436 85 453 85" fill="none" stroke="#656c76" stroke-width="1.5"/>
+<path d="M419 141C436 141 436 141 453 141" fill="none" stroke="#656c76" stroke-width="1.5"/>
+<path d="M419 141C436 141 436 197 453 197" fill="none" stroke="#656c76" stroke-width="1.5"/>
+<path d="M565 85C581.5 85 581.5 141 598 141" fill="none" stroke="#656c76" stroke-width="1.5"/>
+<path d="M565 141C581.5 141 581.5 141 598 141" fill="none" stroke="#656c76" stroke-width="1.5"/>
+<path d="M565 197C581.5 197 581.5 141 598 141" fill="none" stroke="#656c76" stroke-width="1.5"/>
+<rect x="24.5" y="128.5" width="95" height="45" rx="6" fill="#0d1117" stroke="#3d444d"/>
+<rect x="20.5" y="123.5" width="103" height="45" rx="6" fill="#0d1117" stroke="#3d444d"/>
+<rect x="16.5" y="118.5" width="111" height="45" rx="6" fill="#0d1117" stroke="#3d444d"/>
+<g class="fo" style="animation-delay:0.30s"><circle cx="33" cy="141" r="6.25" fill="none" stroke="#9198a1" stroke-width="1.5"/></g>
+<g class="fi" style="animation-delay:0.30s"><g class="fo" style="animation-delay:0.80s"><circle class="spin" style="animation-iteration-count:2" cx="33" cy="141" r="6" fill="none" stroke="#d29922" stroke-width="2" stroke-dasharray="26 12" stroke-linecap="round"/></g></g>
+<g class="pop" style="animation-delay:0.80s"><circle cx="33" cy="141" r="7" fill="#3fb950"/><path d="M29.8 141.1l2.1 2.1 4.3-4.3" fill="none" stroke="#0d1117" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="48" y="138" class="n">research</text>
+<text x="48" y="153" class="m">read only</text>
+<rect x="162.5" y="118.5" width="111" height="45" rx="6" fill="#0d1117" stroke="#3d444d"/>
+<g class="fo" style="animation-delay:0.80s"><circle cx="179" cy="141" r="6.25" fill="none" stroke="#9198a1" stroke-width="1.5"/></g>
+<g class="fi" style="animation-delay:0.80s"><g class="fo" style="animation-delay:1.30s"><circle class="spin" style="animation-iteration-count:3" cx="179" cy="141" r="6" fill="none" stroke="#d29922" stroke-width="2" stroke-dasharray="26 12" stroke-linecap="round"/></g></g>
+<g class="pop" style="animation-delay:1.30s"><circle cx="179" cy="141" r="7" fill="#3fb950"/><path d="M175.8 141.1l2.1 2.1 4.3-4.3" fill="none" stroke="#0d1117" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="194" y="138" class="n">plan</text>
+<text x="194" y="153" class="m">lead agent</text>
+<rect x="315.5" y="128.5" width="95" height="45" rx="6" fill="#0d1117" stroke="#3d444d"/>
+<rect x="311.5" y="123.5" width="103" height="45" rx="6" fill="#0d1117" stroke="#3d444d"/>
+<rect x="307.5" y="118.5" width="111" height="45" rx="6" fill="#0d1117" stroke="#3d444d"/>
+<g class="fo" style="animation-delay:1.30s"><circle cx="324" cy="141" r="6.25" fill="none" stroke="#9198a1" stroke-width="1.5"/></g>
+<g class="fi" style="animation-delay:1.30s"><g class="fo" style="animation-delay:1.80s"><circle class="spin" style="animation-iteration-count:4" cx="324" cy="141" r="6" fill="none" stroke="#d29922" stroke-width="2" stroke-dasharray="26 12" stroke-linecap="round"/></g></g>
+<g class="pop" style="animation-delay:1.80s"><circle cx="324" cy="141" r="7" fill="#3fb950"/><path d="M320.8 141.1l2.1 2.1 4.3-4.3" fill="none" stroke="#0d1117" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="339" y="138" class="n">build</text>
+<text x="339" y="153" class="m">in parallel</text>
+<rect x="453.5" y="62.5" width="111" height="45" rx="6" fill="#0d1117" stroke="#3d444d"/>
+<g class="fo" style="animation-delay:1.80s"><circle cx="470" cy="85" r="6.25" fill="none" stroke="#9198a1" stroke-width="1.5"/></g>
+<g class="fi" style="animation-delay:1.80s"><g class="fo" style="animation-delay:2.30s"><circle class="spin" style="animation-iteration-count:4" cx="470" cy="85" r="6" fill="none" stroke="#d29922" stroke-width="2" stroke-dasharray="26 12" stroke-linecap="round"/></g></g>
+<g class="pop" style="animation-delay:2.30s"><circle cx="470" cy="85" r="7" fill="#3fb950"/><path d="M466.8 85.1l2.1 2.1 4.3-4.3" fill="none" stroke="#0d1117" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="485" y="82" class="n">review</text>
+<text x="485" y="97" class="m">independent</text>
+<rect x="453.5" y="118.5" width="111" height="45" rx="6" fill="#0d1117" stroke="#3d444d"/>
+<g class="fo" style="animation-delay:1.80s"><circle cx="470" cy="141" r="6.25" fill="none" stroke="#9198a1" stroke-width="1.5"/></g>
+<g class="fi" style="animation-delay:1.80s"><g class="fo" style="animation-delay:2.45s"><circle class="spin" style="animation-iteration-count:5" cx="470" cy="141" r="6" fill="none" stroke="#d29922" stroke-width="2" stroke-dasharray="26 12" stroke-linecap="round"/></g></g>
+<g class="pop" style="animation-delay:2.45s"><circle cx="470" cy="141" r="7" fill="#3fb950"/><path d="M466.8 141.1l2.1 2.1 4.3-4.3" fill="none" stroke="#0d1117" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="485" y="138" class="n">browser</text>
+<text x="485" y="153" class="m">screenshots</text>
+<rect x="453.5" y="174.5" width="111" height="45" rx="6" fill="#0d1117" stroke="#3d444d"/>
+<g class="fo" style="animation-delay:1.80s"><circle cx="470" cy="197" r="6.25" fill="none" stroke="#9198a1" stroke-width="1.5"/></g>
+<g class="fi" style="animation-delay:1.80s"><g class="fo" style="animation-delay:2.60s"><circle class="spin" style="animation-iteration-count:5" cx="470" cy="197" r="6" fill="none" stroke="#d29922" stroke-width="2" stroke-dasharray="26 12" stroke-linecap="round"/></g></g>
+<g class="pop" style="animation-delay:2.60s"><circle cx="470" cy="197" r="7" fill="#3fb950"/><path d="M466.8 197.1l2.1 2.1 4.3-4.3" fill="none" stroke="#0d1117" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="485" y="194" class="n">test</text>
+<text x="485" y="209" class="m">behavior</text>
+<rect x="598.5" y="118.5" width="111" height="45" rx="6" fill="#0d1117" stroke="#3d444d"/>
+<g class="fo" style="animation-delay:2.60s"><circle cx="615" cy="141" r="6.25" fill="none" stroke="#9198a1" stroke-width="1.5"/></g>
+<g class="fi" style="animation-delay:2.60s"><g class="fo" style="animation-delay:3.10s"><circle class="spin" style="animation-iteration-count:5" cx="615" cy="141" r="6" fill="none" stroke="#d29922" stroke-width="2" stroke-dasharray="26 12" stroke-linecap="round"/></g></g>
+<g class="pop" style="animation-delay:3.10s"><circle cx="615" cy="141" r="7" fill="#3fb950"/><path d="M611.8 141.1l2.1 2.1 4.3-4.3" fill="none" stroke="#0d1117" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="630" y="138" class="n">ship</text>
+<text x="630" y="153" class="m">I sign off</text>
+<circle cx="128" cy="141" r="3" fill="#0d1117" stroke="#656c76" stroke-width="1.5"/>
+<circle cx="162" cy="141" r="3" fill="#0d1117" stroke="#656c76" stroke-width="1.5"/>
+<circle cx="274" cy="141" r="3" fill="#0d1117" stroke="#656c76" stroke-width="1.5"/>
+<circle cx="307" cy="141" r="3" fill="#0d1117" stroke="#656c76" stroke-width="1.5"/>
+<circle cx="419" cy="141" r="3" fill="#0d1117" stroke="#656c76" stroke-width="1.5"/>
+<circle cx="453" cy="85" r="3" fill="#0d1117" stroke="#656c76" stroke-width="1.5"/>
+<circle cx="453" cy="141" r="3" fill="#0d1117" stroke="#656c76" stroke-width="1.5"/>
+<circle cx="453" cy="197" r="3" fill="#0d1117" stroke="#656c76" stroke-width="1.5"/>
+<circle cx="565" cy="85" r="3" fill="#0d1117" stroke="#656c76" stroke-width="1.5"/>
+<circle cx="598" cy="141" r="3" fill="#0d1117" stroke="#656c76" stroke-width="1.5"/>
+<circle cx="565" cy="141" r="3" fill="#0d1117" stroke="#656c76" stroke-width="1.5"/>
+<circle cx="565" cy="197" r="3" fill="#0d1117" stroke="#656c76" stroke-width="1.5"/>
+</svg>
