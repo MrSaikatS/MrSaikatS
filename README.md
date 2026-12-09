@@ -1,39 +1,48 @@
 <div align="center">
 
-<img src="https://github.com/MrSaikatS/MrSaikatS/raw/main/hello.gif" alt="hello" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/MrSaikatS/MrSaikatS/raw/main/assets/graph-dark.svg">
+  <img src="https://github.com/MrSaikatS/MrSaikatS/raw/main/assets/graph-light.svg" alt="A GitHub-style contribution graph whose green squares spell SAIKAT">
+</picture>
 
 ### _Programmer, Human Being._
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Teaching+full-stack+%2B+cloud+DevOps+since+2017;Shipping+production-grade%2C+security-first+systems;CTO+%40+Avira+Digital+Studios;Lead+Instructor+%40+Central+Institute+of+Technology" alt="Typing SVG" />
+Teaching at [Central Institute of Technology](https://citindia.in/) · Building at [Avira Digital Studios](https://aviradigitalstudios.com/)
 
-[![Location](https://img.shields.io/badge/Kolkata-India-blue?style=flat-square&logo=googlemaps&logoColor=white)](https://github.com/MrSaikatS)
-[![Email](https://img.shields.io/badge/Email-saikatsardar5%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:saikatsardar5@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-MrSaikatSardar-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mrsaikatsardar)
+I teach students to build and deploy software the same way I do for real clients at Avira Digital Studios. Production standards, security and performance come first, in class and in client work.
+
+`TypeScript` `React` `Next.js` `Node.js` `Fastify` `Prisma` `Tailwind CSS`
 
 </div>
 
 ---
 
+#### What I teach · [Central Institute of Technology](https://citindia.in/)
+
+- Full-stack development: TypeScript, React, Next.js, Node.js
+- Cloud deployment and scaling, the way real client projects ship
+- Authentication and security, the same setup I build for clients
+- Capstone projects: build → deploy → maintain
+
+#### What I build · [Avira Digital Studios](https://aviradigitalstudios.com/)
+
+- Architecture and end-to-end delivery for production systems
+- Cloud deployments tuned for performance and scale
+- Authentication and security: secrets, least privilege, hardening, reviews
+- CI/CD and release automation
+
+#### AI in my workflow
+
+- Agents I work with: Claude Code, OpenCode and T3 Code
+- Used for coding, code review, testing, docs and automation
+- The agents speed up the work. I review and own everything that ships.
+
+---
+
 <div align="center">
-I teach learners to build real, deployable products - frontend, backend, databases, CI/CD, and production deployment - then apply the same standards in real delivery as a CTO and engineer.
+
+Designed with ❤️ & Developed with 🧠
+
+Kolkata, India · [saikatsardar5@gmail.com](mailto:saikatsardar5@gmail.com) · [LinkedIn](https://www.linkedin.com/in/mrsaikatsardar)
+
 </div>
-
-## 🎓 What I teach - Central Institute of Technology (CIT)
-
-[citindia.in](https://citindia.in/)
-
-- Full-stack web/app development - TypeScript, React, Next.js, Node.js
-- Production deployment - networking, reverse proxy (Nginx), release workflows
-- Capstone projects - build → deploy → maintain, with security & reliability practices baked in
-
-## 🏗️ What I build - Avira Digital Studios India
-
-[aviradigitalstudios.com](https://aviradigitalstudios.com/)
-
-- Own architecture and end-to-end delivery for production systems
-- Secure SDLC - secrets management, least privilege, hardening, reviews
-- CI/CD + release automation, performance, reliability, and maintainability
-
-## 🤖 AI in my workflow
-
-I use Agentic AI to accelerate engineering work - coding, reviews, testing, docs, automation - and it's boosted delivery productivity by roughly 3× in practice.
